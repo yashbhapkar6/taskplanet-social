@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" fill="none">
+  <defs>
+    <linearGradient id="tpGrad" x1="0" y1="0" x2="64" y2="64" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#2563EB" />
+      <stop offset="55%" stop-color="#4F46E5" />
+      <stop offset="100%" stop-color="#7C3AED" />
+    </linearGradient>
+  </defs>
+  <rect width="64" height="64" rx="18" fill="url(#tpGrad)" />
+  <circle cx="32" cy="30" r="14" stroke="#FFFFFF" stroke-width="3.5" />
+  <ellipse cx="32" cy="30" rx="22" ry="7.5" transform="rotate(-20 32 30)" stroke="#FFFFFF" stroke-width="3" stroke-linecap="round" />
+  <circle cx="48" cy="18" r="4" fill="#FDE047" />
+</svg>
